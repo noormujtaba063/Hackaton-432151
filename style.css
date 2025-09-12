@@ -15,7 +15,7 @@ body {
 .nav {
     display: flex;
     justify-content: space-between;
-    margin-top: 10px;
+    margin-top: 10pz;
 }
 
 .nav>.logo {
@@ -26,7 +26,7 @@ body {
 .nav>.rightside {
     margin-top: 10px;
     margin-right: 90px;
-    width: 260px;
+    width: 300px;
     justify-content: space-between;
     display: flex;
     align-items: center;
@@ -39,7 +39,7 @@ body {
 }
 
 .rightside>.about {
-    margin-left: 20px;
+    /* margin-left: 20px; */
     text-decoration: none;
     color: black;
 }
@@ -60,7 +60,7 @@ body {
 .page1 {
     display: flex;
     background-color: #7C4EE4;
-    width: 1360px;
+    width: 1366px;
     height: 796px;
     margin-top: 20px;
 
@@ -71,7 +71,7 @@ body {
      */
     margin-left: 102px;
     height: 474px;
-    width: 580px;
+    width: 560;
 }
 
 .allcontent>.fpost {
@@ -179,6 +179,7 @@ body {
 }
 
 .bar {
+    width: 1296px;
     margin-top: 800px;
     margin-left: 30px;
     display: flex;
@@ -249,6 +250,7 @@ body {
     flex-direction: column;
 
     margin-left: 30px;
+    width: 1296px;
 }
 
 .cards>.img {
@@ -289,7 +291,9 @@ body {
 }
 
 .bar2 {
+    width: 1296px;
     margin-left: 30px;
+    margin-top: 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -327,7 +331,7 @@ body {
 .last2pg>.bgcolor {
     background-color: #7C4EE4;
     height: 500px;
-    width: 1360px;
+    width: 1366px;
     position: absolute;
 }
 
@@ -401,49 +405,15 @@ body {
 }
 
 .footer>.smlogo {
-    margin-top: 20px;
+    margin-top: 40px;
+    margin-bottom: 40px;
 }
 
-
-@media only screen and (max-width:769px) {
-    .nav>.logo {
-        margin-left: 50px;
-    }
-    .page1>.bgcolor{height: 400px;}
-
-    .allcontent {
-        margin-left: 50px;
-        width: 768px;
-    }
-
-    .allcontent>.fpost {
-        font-size: small;
-        margin-top: 100px;
-    }
-
-    .allcontent>.maintxt {
-        font-size: 30px;
-        width: 250px;
-        line-height: 50px;
-    }
-
-    .allcontent>.moretxt {
-        font-size: 9px;
-        width: 240px;
-        margin-top: 20px;
-    }
-
-    .allcontent>.rdmore {
-        font-size: small;
-        margin-top: -20px;
-        padding: 8px 23px 8px 23px;
-    }
-
-    .page1>.pg1pic {
-        width: 303px;
-        height: 288px;
-        margin-top: 110px;
-        margin-left: -430px;
-    }
-
+@media only screen and (max-width:430px) {
+    .menubtn{display: flex;
+    }    
+    .rightside>.blog{display: none;}
+    .contact{display: none;}
+    .search{display: none;}
+    .about{display: none;}
 }
